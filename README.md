@@ -1,15 +1,15 @@
 # Consumer Behaviour Analysis
 
-A data-driven project exploring the psychological and behavioral patterns of consumers in various market segments.
+A data-driven research project focused on uncovering patterns in consumer psychology, purchasing decisions, and market interactions.
 
-## Analysis Focus
+## Key Research Areas
 
-- **Purchase Intent**: Factors driving consumers to choose specific products.
-- **Market Segmentation**: Grouping consumers based on demographics and psychographics.
-- **Impact of Digital Marketing**: How online campaigns influence buying decisions.
+- **Psychographic Segmentation**: Understanding how values and beliefs drive purchasing behavior.
+- **Market Influence Strategy**: Analysis of the effectiveness of various marketing channels.
+- **Predictive Buying Patterns**: Statistical modeling of repeat purchases and brand loyalty.
 
 ## Contents
 
-- Research papers and survey results.
-- Statistical analysis using R or Python.
-- Behavioral economics models applied to consumer data.
+- Academic whitepapers.
+- Dataset analysis scripts (R/Python).
+- Behavioral models for modern e-commerce.
